@@ -1,0 +1,198 @@
+:root {
+    --bahandi-green: #00b140;
+    --light-bg: #ffffff; /* Заменили темный фон на белый */
+    --card-light: #f9f9f9; /* Светлый фон для карточек */
+    --text-main: #333333; /* Темный текст для белого фона */
+    --text-gray: #777;
+    --accent-yellow: #ffcc00;
+}
+
+/* --- Базовые стили --- */
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: 'Arial', sans-serif; 
+}
+
+body {
+    background-color: var(--light-bg);
+    color: var(--text-main);
+}
+
+header {
+    background-color: var(--bahandi-green);
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.nav-links { display: flex; gap: 15px; }
+
+.menu-btn {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu-btn:hover { background: rgba(255, 255, 255, 0.4); }
+
+.container { 
+    max-width: 1300px; 
+    margin: 40px auto; 
+    padding: 0 20px; 
+    background-color: var(--light-bg);
+}
+
+/* --- Главная страница (Сетка карточек) --- */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); 
+    gap: 30px;
+}
+
+.product-card {
+    background: var(--card-light);
+    border-radius: 25px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    border: 1px solid #eee; /* Тонкая рамка */
+    cursor: pointer;
+}
+
+.product-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    border-radius: 20px;
+    background: white;
+}
+
+/* --- СТРАНИЦА ТОВАРА (DetailPage) - Теперь светлая --- */
+.detail-container {
+    background-color: var(--light-bg); /* Был темным */
+    color: var(--text-main); /* Текст стал темным */
+    padding: 40px;
+    min-height: 100vh;
+}
+
+.product-main-card {
+    display: flex;
+    background-color: var(--card-light);
+    border-radius: 25px;
+    overflow: hidden;
+    padding: 30px;
+    gap: 40px;
+    align-items: flex-start;
+    border: 1px solid #eee;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.product-image-section img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 20px;
+    object-fit: cover;
+    background: white;
+}
+
+.product-id { color: var(--text-gray); margin-bottom: 10px; font-size: 14px; }
+.product-title { font-size: 32px; margin-bottom: 15px; color: var(--text-main); }
+.product-description { color: #555; line-height: 1.6; margin-bottom: 20px; }
+.product-composition { margin-bottom: 30px; font-style: italic; color: #777; }
+
+.price-text {
+    font-size: 26px;
+    font-weight: bold;
+    color: var(--bahandi-green); /* На светлом фоне зеленый смотрится лучше желтого */
+}
+
+.add-to-cart-btn {
+    background: var(--bahandi-green);
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-to-cart-btn:hover {
+    background: #008a32;
+}
+
+/* --- Отзывы (Reviews) - Светлая тема --- */
+.reviews-section {
+    margin-top: 50px;
+    max-width: 800px;
+}
+
+.review-form {
+    background: #f0f0f0;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.review-form textarea {
+    width: 100%;
+    height: 100px;
+    background: white;
+    border: 1px solid #ddd;
+    color: #333;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    resize: none;
+}
+
+.review-item {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #eee;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+}
+
+.review-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    color: var(--bahandi-green);
+    font-weight: bold;
+}
+
+.review-text {
+    color: #444;
+}
+
+/* --- Остальное --- */
+.reg-card {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 25px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+    border: 1px solid #eee;
+}
+
+.reg-card input {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    background-color: #fcfcfc;
+}
